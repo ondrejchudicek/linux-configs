@@ -1,5 +1,5 @@
 {
-  "margin-top" : 3,
+    "margin-top" : 3,
     "margin-left": -15,
     "margin-right": -5,
     "height" : 25,
@@ -17,6 +17,7 @@
     "battery",
     ],
     "hyprland/workspaces": {
+      "tooltip": false,
       "format": "{icon}",
       "on-click": "activate",
       "format-icons": {
@@ -58,7 +59,7 @@
     },
     "network": {
       "format-wifi": "  {signalStrength}%",
-      "format-ethernet": "{cidr} ",
+      "format-ethernet": "{cidr} ",
       "tooltip-format": "{ifname} via {gwaddr} ",
       "format-linked": "{ifname} (No IP) ",
       "format-disconnected": " ⚠ ",

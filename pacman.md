@@ -1,1 +1,1 @@
-sudo pacman -S --needed gcc foot btop firefox nvim rofi waybar yazi hyprpaper fastfetch base-devel reaper nautilus gcc-libs mpv hyprlock unzip mako pavucontrol adw-gtk-theme xdg-desktop-portal-gtk qemu-desktop libvirt virt-manager dnsmasq
+sudo pacman -S --needed gcc foot btop firefox nvim rofi waybar yazi hyprpaper hypridle fastfetch base-devel reaper nautilus gcc-libs mpv hyprlock unzip mako pavucontrol adw-gtk-theme xdg-desktop-portal-gtk qemu-desktop libvirt virt-manager dnsmasq

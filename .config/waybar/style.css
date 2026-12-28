@@ -2,6 +2,7 @@
 
 * {
     font-family: "JetBrainsMono Nerd Font", Roboto, Helvetica, Arial, sans-serif;
+    font-weight: 400;
     font-size: 14px;
 }
 
@@ -22,7 +23,6 @@ button {
 
 /* https://github.com/Alexays/Waybar/wiki/FAQ#the-workspace-buttons-have-a-strange-hover-effect */
 button:hover {
-    background: inherit;
     box-shadow: none;
     text-shadow: none;
     background: none;
