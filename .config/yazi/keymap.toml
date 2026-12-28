@@ -1,0 +1,4 @@
+[mgr]
+append_keymap = [
+{on = "T", run = 'shell "$SHELL" --block', desc = "Open terminal",}
+] 

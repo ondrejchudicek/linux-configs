@@ -1,0 +1,9 @@
+[SddmGreeterTheme]
+Name=hyprlock
+Description=SDDM theme matching my hyprlock
+Type=sddm-theme
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=hyprlock
+Theme-API=2.0
+QtVersion=6
