@@ -1,0 +1,27 @@
+{ "workbench.colorTheme": "Omarchy",
+    "update.mode": "none",
+    "[typescriptreact]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "editor.formatOnSave": true,
+    "editor.minimap.enabled": false,
+    "vscode-translucent.effect": "acrylic",
+    "chat.disableAIFeatures": true,
+    "[html]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[typescript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "keyboard.dispatch": "keyCode", //makes capslock and esc swap work
+    "vim.useCtrlKeys": true,
+    "vim.handleKeys": {
+        "<C-e>": false,
+        "<C-w>": false,
+        "<C-f>": false
+    },
+    "[css]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "editor.fontFamily": "'JetBrainsMono Nerd Font', monospace"
+}

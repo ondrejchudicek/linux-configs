@@ -1,8 +1,14 @@
 mozilla
 
-.config/Code - OSS
+.config/Code - OSS/*
+!.config/Code - OSS/User/
+.config/Code - OSS/User/*
 !.config/Code - OSS/User/settings.json
+!.config/Code - OSS/User/keybindings.json
+!.config/Code - OSS/User/snippets/
 
-.vscode-oss/
+.vscode-oss/*
+!.vscode-oss/extensions/
+.vscode-oss/extensions/*
 !.vscode-oss/extensions/omarchy-theme
 !.vscode-oss/extensions/extensions.json
