@@ -1,1 +1,8 @@
-mozilla/
+mozilla
+
+.config/Code - OSS
+!.config/Code - OSS/User/settings.json
+
+.vscode-oss/
+!.vscode-oss/extensions/omarchy-theme
+!.vscode-oss/extensions/extensions.json
