@@ -1,5 +1,5 @@
-local active = { colors = { "rgba(33ccffee)", "rgba(00ff99ee)" }, angle = 45 }
-local inactive = "rgba(595959aa)"
+local active = { colors = { "rgba(33ccff80)", "rgba(00ff9980)" }, angle = 45 }
+local inactive = "rgba(59595900)"
 
 hl.config({
   general = {
@@ -16,7 +16,7 @@ hl.config({
       right = 6,
       bottom = 6,
     },
-    border_size = 0,
+    border_size = 1,
   },
   decoration = {
     shadow = { enabled = false },
@@ -47,14 +47,14 @@ hl.config({
     key_press_enables_dpms = true,
     mouse_move_enables_dpms = true,
   },
-  animations = { enabled = true },
+  animations = { enabled = true},
 })
 
 hl.curve("easeOutQuint", { type = "bezier", points = { { 0.23, 1 }, { 0.32, 1 } } })
 hl.curve("linear", { type = "bezier", points = { { 0, 0 }, { 1, 1 } } })
 
-hl.animation({ leaf = "windows", enabled = true, speed = 3.03, bezier = "easeOutQuint" })
-hl.animation({ leaf = "windowsIn", enabled = true, speed = 3.28, bezier = "easeOutQuint", style = "popin 87%" })
-hl.animation({ leaf = "windowsOut", enabled = true, speed = 1.19, bezier = "linear", style = "popin 87%" })
-hl.animation({ leaf = "border", enabled = true, speed = 4.31, bezier = "easeOutQuint" })
+hl.animation({ leaf = "windows", enabled = true, speed = 2, bezier = "easeOutQuint" })
+hl.animation({ leaf = "windowsIn", enabled = true, speed = 2, bezier = "easeOutQuint", style = "popin 87%" })
+hl.animation({ leaf = "windowsOut", enabled = true, speed = 1, bezier = "linear", style = "popin 87%" })
+hl.animation({ leaf = "border", enabled = false, speed = 4, bezier = "easeOutQuint" })
 hl.animation({ leaf = "workspaces", enabled = false })

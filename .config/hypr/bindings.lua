@@ -120,7 +120,9 @@ bind("SUPER + CTRL + V", "cliphist list | fuzzel --dmenu | cliphist decode | wl-
 -- System
 bind("SUPER + CTRL + L", "hyprlock")
 bind("SUPER + SHIFT + ESCAPE", hl.dsp.exit()) -- not from Omarchy: log out
-bind("PRINT", [[grim -g "$(slurp)" - | wl-copy]])
+--bind("PRINT", [[grim -g "$(slurp)" - | wl-copy]])
+bind("PRINT", [[mkdir -p ~/Pictures/Screenshots && g=$(slurp) && f=~/Pictures/Screenshots/$(date +%F_%H-%M-%S).png && grim -g "$g" "$f" && wl-copy -t image/png < "$f"]])
+bind("SHIFT + PRINT", [[mkdir -p ~/Pictures/Screenshots && grim ~/Pictures/Screenshots/$(date +%F_%H-%M-%S).png]])
 bind("SUPER + PRINT", "pkill hyprpicker || hyprpicker -a")
 
 -- Media keys
